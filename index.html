@@ -82,7 +82,7 @@
         cursor: pointer;
     }
     .work-row:last-child { border-bottom: none; }
-    .work-row:focus, .proj-row:focus {
+    .work-row:focus, .proj-row:focus, .int-item:focus, .edu-row:focus {
         outline: 2px solid var(--c-accent);
         outline-offset: -2px;
     }
@@ -122,10 +122,10 @@
 
     .sec-label {
         font-family: 'Syne', sans-serif;
-        font-weight: 800;
+        font-weight: 700;
         font-size: 9px;
         text-transform: uppercase;
-        letter-spacing: 2.5px;
+        letter-spacing: 2px;
         color: var(--c-dim);
     }
 
@@ -274,7 +274,6 @@
 
             <!-- NAV -->
             <div style="padding:14px 24px;border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
-                <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:800;letter-spacing:-0.5px;color:var(--c-name);">my</span>
                 <div class="theme-btn" onclick="toggleTheme()">
                     <i class="ti ti-moon" id="ico" style="font-size:12px;color:var(--c-btn);"></i>
                     <span id="tt" style="color:var(--c-btn);">Dark</span>
@@ -344,7 +343,7 @@
                 <div class="work-row" tabindex="0" role="button" aria-label="View Cloud Works details" onclick="openModal('cloudworks')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('cloudworks')}">
                     <div class="wl">
                         <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Cloud Works</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-btn);margin-bottom:3px;">Senior Java Engineer</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Senior Java Engineer</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">May 2022 – Apr 2025 · 3 yrs</div>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
@@ -358,7 +357,7 @@
                 <div class="work-row" tabindex="0" role="button" aria-label="View Focus Invest details" onclick="openModal('focusinvest')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('focusinvest')}">
                     <div class="wl">
                         <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Focus Invest</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-btn);margin-bottom:3px;">Java Engineer & Co-Founder</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Java Engineer & Co-Founder</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Dec 2021 – May 2022 · 6 mos</div>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
@@ -372,7 +371,7 @@
                 <div class="work-row" tabindex="0" role="button" aria-label="View DefenseTech details" onclick="openModal('defensetech')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('defensetech')}" style="border-bottom:none;">
                     <div class="wl">
                         <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">DefenseTech NDA</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-btn);margin-bottom:3px;">Lead SE → Java Developer</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Lead SE → Java Developer</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Dec 2018 – Dec 2021 · 3 yrs</div>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
@@ -381,6 +380,13 @@
                         <div style="display:flex;gap:4px;flex-wrap:wrap;">
                             <span class="tag-work">Java</span><span class="tag-work">C4ISR</span><span class="tag-work">DefenseTech</span>
                         </div>
+                    </div>
+                </div>
+                <div style="padding:11px 24px;border-top:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);">Open to new roles &amp; collaboration</span>
+                    <div style="display:flex;align-items:center;gap:16px;">
+                        <a href="https://drive.google.com/file/d/1jsbGeLWvVqNuNxFto_knkXLTzm_wTwuu/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;text-decoration:none;">↓ Download CV</a>
+                        <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Write me</span>
                     </div>
                 </div>
             </div>
@@ -418,6 +424,10 @@
                         </div>
                     </div>
                 </div>
+                <div style="padding:11px 24px;border-top:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);">Open to collaboration &amp; partnerships · happy to share experience</span>
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Let's discuss</span>
+                </div>
             </div>
 
             <!-- LIFE & INTERESTS -->
@@ -426,28 +436,36 @@
                     <span class="sec-label">Life & Interests</span>
                 </div>
                 <div id="intRow1" style="display:grid;grid-template-columns:1fr 1fr;border-bottom:0.5px solid var(--border);">
-                    <div id="ii1" style="padding:22px;border-right:0.5px solid var(--border);">
+                    <div id="ii1" class="int-item" tabindex="0" role="button" aria-label="View Electric skateboarding details" onclick="openModal('skating')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('skating')}" style="padding:22px;border-right:0.5px solid var(--border);cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Electric skateboarding</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">My main way of getting around Valencia. There's something about riding that clears the head better than anything else.</div>
                         <span class="tag-work">Skateboard</span>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
-                    <div id="ii2" style="padding:22px;">
+                    <div id="ii2" class="int-item" tabindex="0" role="button" aria-label="View Padel details" onclick="openModal('padel')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('padel')}" style="padding:22px;cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Padel</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Weekend sport. Fast, social, addictive. If you play — let's book a court.</div>
                         <span class="tag-work">Padel</span>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                 </div>
                 <div id="intRow2" style="display:grid;grid-template-columns:1fr 1fr;">
-                    <div id="ii3" style="padding:22px;border-right:0.5px solid var(--border);">
+                    <div id="ii3" class="int-item" tabindex="0" role="button" aria-label="View Coffee culture details" onclick="openModal('coffee')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('coffee')}" style="padding:22px;border-right:0.5px solid var(--border);cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Coffee culture</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Not just a morning ritual. Origin, process, the cup. Valencia has good spots.</div>
                         <span class="tag-work">Coffee</span>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
-                    <div id="ii4" style="padding:22px;">
+                    <div id="ii4" class="int-item" tabindex="0" role="button" aria-label="View Film photography details" onclick="openModal('film')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('film')}" style="padding:22px;cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Film photography</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Slower, more intentional. Shooting film forces you to think before you click.</div>
                         <span class="tag-work">Film photo</span>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
+                </div>
+                <div style="padding:11px 24px;border-top:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);">In Valencia? Up for coffee or padel</span>
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Write me</span>
                 </div>
             </div>
 
@@ -456,11 +474,12 @@
                 <div style="padding:18px 24px;border-bottom:0.5px solid var(--border);">
                     <span class="sec-label">Education</span>
                 </div>
-                <div id="eduRow1" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);">
+                <div id="eduRow1" class="edu-row" tabindex="0" role="button" aria-label="View Master's degree details" onclick="openModal('masters')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('masters')}" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);cursor:pointer;">
                     <div id="el1" style="padding:22px 24px;border-right:0.5px solid var(--border);">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Master's degree</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Computer Science</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);">Sep 2022 – Jan 2024</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Sep 2022 – Jan 2024</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div style="padding:22px 24px;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--c-name);margin-bottom:5px;">State University of Information and Communication Technologies</div>
@@ -470,11 +489,12 @@
                         </div>
                     </div>
                 </div>
-                <div id="eduRow2" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);">
+                <div id="eduRow2" class="edu-row" tabindex="0" role="button" aria-label="View Bachelor's degree details" onclick="openModal('bachelors')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('bachelors')}" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);cursor:pointer;">
                     <div id="el2" style="padding:22px 24px;border-right:0.5px solid var(--border);">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Bachelor's degree</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Computer Science</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);">Sep 2018 – Jun 2022</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Sep 2018 – Jun 2022</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div style="padding:22px 24px;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--c-name);margin-bottom:5px;">State University of Information and Communication Technologies</div>
@@ -484,11 +504,12 @@
                         </div>
                     </div>
                 </div>
-                <div id="eduRow3" style="display:grid;grid-template-columns:1fr 2.2fr;">
+                <div id="eduRow3" class="edu-row" tabindex="0" role="button" aria-label="View High School details" onclick="openModal('highschool')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('highschool')}" style="display:grid;grid-template-columns:1fr 2.2fr;cursor:pointer;">
                     <div id="el3" style="padding:22px 24px;border-right:0.5px solid var(--border);">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">High School</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Physics & Mathematics</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);">2014 – 2018</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">2014 – 2018</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div style="padding:22px 24px;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--c-name);margin-bottom:5px;">Physics & Mathematics Lyceum</div>
@@ -508,9 +529,9 @@
                 </div>
                 <div id="contactRight" style="padding:32px 24px;display:flex;flex-direction:column;gap:10px;justify-content:center;background:var(--bg-surface);">
                     <a href="mailto:mykhailo.yehorin@gmail.com" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-mail" style="font-size:14px;"></i>mykhailo.yehorin@gmail.com</a>
-                    <a href="https://www.linkedin.com/in/mykhailoyehorin/" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-linkedin" style="font-size:14px;"></i>linkedin.com/in/mykhailoyehorin</a>
-                    <a href="https://github.com/mihailegorin" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-github" style="font-size:14px;"></i>github.com/mihailegorin</a>
-                    <a href="https://t.me/hail_mi" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-telegram" style="font-size:14px;"></i>t.me/hail_mi</a>
+                    <a href="https://www.linkedin.com/in/mykhailoyehorin/" target="_blank" rel="noopener noreferrer" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-linkedin" style="font-size:14px;"></i>linkedin.com/in/mykhailoyehorin</a>
+                    <a href="https://github.com/mihailegorin" target="_blank" rel="noopener noreferrer" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-github" style="font-size:14px;"></i>github.com/mihailegorin</a>
+                    <a href="https://t.me/hail_mi" target="_blank" rel="noopener noreferrer" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-telegram" style="font-size:14px;"></i>t.me/hail_mi</a>
                 </div>
             </div>
 
@@ -574,6 +595,70 @@
             bullets: ['Designed modular system for market data ingestion, strategy execution, order management', 'Implemented strategy engines: quant models, SMC, technical analysis', 'Built real-time pipelines: signal generation, order execution, position tracking, risk management', 'Backtesting workflows for strategy validation', 'Full infrastructure development and support'],
             tags: ['Java', 'Spring Boot', 'Quant strategies', 'SMC', 'Tech analysis', 'Backtesting', 'Forex', 'Crypto', 'Risk management'],
             tagType: 'proj'
+        },
+        skating: {
+            company: 'Electric Skateboarding',
+            domain: 'Life & Interests',
+            desc: 'My main way of getting around Valencia. There\'s something about riding that clears the head better than anything else.',
+            bullets: ['Daily commute around Valencia — faster and more fun than any transit', 'Currently riding a Backfire Ranger X2', 'Best route: Turia park to the beach at sunrise'],
+            tags: ['Backfire', 'Valencia', 'Daily commute'],
+            tagType: 'work'
+        },
+        padel: {
+            company: 'Padel',
+            domain: 'Life & Interests',
+            desc: 'Weekend sport. Fast, social, addictive. If you play — let\'s book a court.',
+            bullets: ['Playing weekends at clubs around Valencia', 'Picked it up in 2023, now fully hooked', 'Always looking for people to play with — reach out'],
+            tags: ['Padel', 'Sport', 'Valencia'],
+            tagType: 'work'
+        },
+        coffee: {
+            company: 'Coffee Culture',
+            domain: 'Life & Interests',
+            desc: 'Not just a morning ritual. Origin, process, the cup. Valencia has good spots.',
+            bullets: ['Filter coffee over espresso most days', 'Home brewing with V60 and Aeropress', 'Favourite spots: specialty cafés around Ruzafa and El Carmen'],
+            tags: ['Specialty coffee', 'V60', 'Valencia'],
+            tagType: 'work'
+        },
+        film: {
+            company: 'Film Photography',
+            domain: 'Life & Interests',
+            desc: 'Slower, more intentional. Shooting film forces you to think before you click.',
+            bullets: ['Shooting on 35mm — mostly street and travel', 'Self-developing when I have access to a darkroom', 'Film slows you down in the best way possible'],
+            tags: ['35mm', 'Street photography', 'Analog'],
+            tagType: 'work'
+        },
+        masters: {
+            company: 'Master\'s in Computer Science',
+            role: 'State University of Information and Communication Technologies',
+            period: 'Sep 2022 – Jan 2024',
+            domain: 'Education',
+            desc: 'Master\'s degree in Computer Science. Grade: A (Excellent).',
+            bullets: ['Advanced coursework in distributed systems and software engineering', 'Thesis focused on software architecture patterns', 'Graduated with the highest grade'],
+            tags: ['Computer Science', 'Master\'s', 'Grade A'],
+            tagType: 'work',
+            img: 'assets/diploma-masters.jpeg'
+        },
+        bachelors: {
+            company: 'Bachelor\'s in Computer Science',
+            role: 'State University of Information and Communication Technologies',
+            period: 'Sep 2018 – Jun 2022',
+            domain: 'Education',
+            desc: 'Bachelor\'s degree in Computer Science with a focus on algorithms and data structures.',
+            bullets: ['Core coursework: Algorithms, Data Structures, Systems Programming', 'Foundational studies in networking, databases, and operating systems', 'Concurrent with early professional experience in software engineering'],
+            tags: ['Computer Science', 'Bachelor\'s', 'Algorithms', 'Data Structures'],
+            tagType: 'work',
+            img: 'assets/diploma-bachelors.jpeg'
+        },
+        highschool: {
+            company: 'Physics & Mathematics Lyceum',
+            role: 'High School',
+            period: '2014 – 2018',
+            domain: 'Education',
+            desc: 'Specialised school with an advanced curriculum in physics and mathematics.',
+            bullets: ['Deep focus on mathematics and theoretical physics', 'Strong analytical foundation that shaped my approach to engineering', 'Where the interest in building things first started'],
+            tags: ['Mathematics', 'Physics', 'High School'],
+            tagType: 'work'
         }
     };
 
@@ -582,16 +667,20 @@
     function openModal(key) {
         const d = details[key];
         document.getElementById('modalTitle').textContent = d.company;
-        const bullets = d.bullets.map(b => `<li>${b}</li>`).join('');
+        const roleHtml = d.role ? `<div class="modal-role">${d.role}</div>` : '';
+        const periodHtml = d.period ? `<div class="modal-period">${d.period}</div>` : '';
+        const imgHtml = d.img ? `<img src="${d.img}" style="width:100%;border-radius:var(--border-radius-md);margin-bottom:14px;display:block;" alt="">` : '';
+        const bulletsHtml = d.bullets && d.bullets.length ? `<ul class="modal-bullets">${d.bullets.map(b => `<li>${b}</li>`).join('')}</ul>` : '';
         const tags = d.tags.map(t => `<span class="tag-${d.tagType}" style="font-size:9px;padding:2px 9px;">${t}</span>`).join(' ');
         document.getElementById('modalBody').innerHTML = `
             <div class="modal-domain">${d.domain}</div>
             <div class="modal-company">${d.company}</div>
-            <div class="modal-role">${d.role}</div>
-            <div class="modal-period">${d.period}</div>
+            ${roleHtml}
+            ${periodHtml}
             <div class="modal-rule"></div>
             <div class="modal-desc">${d.desc}</div>
-            <ul class="modal-bullets">${bullets}</ul>
+            ${imgHtml}
+            ${bulletsHtml}
             <div class="modal-tags">${tags}</div>`;
         lastFocused = document.activeElement;
         document.getElementById('modalBackdrop').classList.add('open');
