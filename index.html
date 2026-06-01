@@ -392,7 +392,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="work-row" tabindex="0" role="button" aria-label="View DefenseTech details" onclick="openModal('defensetech')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('defensetech')}" style="border-bottom:none;">
+                <div class="work-row" tabindex="0" role="button" aria-label="View DefenseTech details" onclick="openModal('defensetech')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('defensetech')}">
                     <div class="wl">
                         <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">DefenseTech NDA</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Java Developer → Lead SE</div>
@@ -406,10 +406,6 @@
                         </div>
                     </div>
                 </div>
-                <div style="padding:11px 24px;border-top:0.5px solid var(--border);display:flex;justify-content:flex-end;align-items:center;gap:16px;">
-                    <a href="https://drive.google.com/file/d/1jsbGeLWvVqNuNxFto_knkXLTzm_wTwuu/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;text-decoration:none;">↓ Download CV</a>
-                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Write me</span>
-                </div>
             </div>
 
             <!-- STATUS BAR -->
@@ -421,7 +417,10 @@
                     </div>
                     <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-dimmer);">Valencia, Spain</span>
                 </div>
-                <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Let's talk</span>
+                <div style="display:flex;align-items:center;gap:16px;">
+                    <a href="https://drive.google.com/file/d/1jsbGeLWvVqNuNxFto_knkXLTzm_wTwuu/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;text-decoration:none;">↓ Download CV</a>
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Let's talk</span>
+                </div>
             </div>
 
             <!-- PROJECTS -->
