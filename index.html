@@ -236,7 +236,6 @@
     }
     .modal-role { font-size: 11px; font-family: 'DM Sans', sans-serif; margin-bottom: 3px; color: var(--c-accent); }
     .modal-period { font-size: 10px; font-family: 'DM Sans', sans-serif; margin-bottom: 18px; color: var(--c-dim); }
-    .modal-domain { font-family: 'Syne', sans-serif; font-size: 9px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; color: var(--c-dim); }
     .modal-rule { height: 1.5px; width: 32px; margin-bottom: 16px; background: var(--c-name); }
     .modal-desc { font-size: 11px; font-family: 'DM Sans', sans-serif; line-height: 1.85; margin-bottom: 14px; color: var(--c-muted); }
     .modal-bullets { list-style: none; padding: 0; margin-bottom: 16px; }
@@ -297,7 +296,7 @@
         <div class="site" style="border:0.5px solid var(--border-strong);background:var(--bg-surface);">
 
             <!-- NAV -->
-            <div style="padding:14px 24px;border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+            <div style="padding:14px 24px;border-bottom:0.5px solid var(--border);display:flex;justify-content:flex-end;align-items:center;">
                 <div class="theme-btn" onclick="toggleTheme()">
                     <i class="ti ti-moon" id="ico" style="font-size:12px;color:var(--c-btn);"></i>
                     <span id="tt" style="color:var(--c-btn);">Dark</span>
@@ -321,7 +320,7 @@
                 <div id="p1" style="padding:22px;border-right:0.5px solid var(--border);">
                     <div class="sec-label" style="margin-bottom:12px;">Work & Career</div>
                     <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:7px;">Lead Engineer</div>
-                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">Team Lead + Tech Lead. 7+ years across FinTech, DefenseTech, Retail & SaaS. Product mindset.</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Team Lead + Tech Lead. 7+ years across FinTech, DefenseTech, Retail & SaaS. Product mindset.</div>
                     <div style="display:flex;gap:4px;flex-wrap:wrap;">
                         <span class="tag-work">Java 21</span><span class="tag-work">Spring</span><span class="tag-work">AWS</span><span class="tag-work">Team Lead</span>
                     </div>
@@ -329,7 +328,7 @@
                 <div id="p2" style="padding:22px;border-right:0.5px solid var(--border);">
                     <div class="sec-label" style="margin-bottom:12px;">Personal Projects</div>
                     <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:7px;">QuantEdge Systems</div>
-                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">Production-grade algo-trading platform. Quant, SMC & tech-analysis strategies. Forex & crypto.</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Production-grade algo-trading platform. Quant, SMC & tech-analysis strategies. Forex & crypto.</div>
                     <div style="display:flex;gap:4px;flex-wrap:wrap;">
                         <span class="tag-proj">Quant</span><span class="tag-proj">SMC</span><span class="tag-proj">Forex · Crypto</span>
                     </div>
@@ -337,7 +336,7 @@
                 <div id="p3" style="padding:22px;">
                     <div class="sec-label" style="margin-bottom:12px;">Life & Interests</div>
                     <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:7px;">Beyond the screen</div>
-                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">Electric skateboarding, padel, specialty coffee. Occasionally shooting film.</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Electric skateboarding, padel, specialty coffee. Occasionally shooting film.</div>
                     <div style="display:flex;gap:4px;flex-wrap:wrap;">
                         <span class="tag-int">Padel</span><span class="tag-int">Skate</span><span class="tag-int">Coffee</span><span class="tag-int">Film</span>
                     </div>
@@ -446,7 +445,7 @@
                     </div>
                 </div>
                 <div style="padding:11px 24px;border-top:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);">Open to collaboration &amp; partnerships · happy to share experience</span>
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);">Open to collaboration &amp; partnerships · Happy to share experience</span>
                     <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Let's discuss</span>
                 </div>
             </div>
@@ -459,13 +458,13 @@
                 <div id="intRow1" style="display:grid;grid-template-columns:1fr 1fr;border-bottom:0.5px solid var(--border);">
                     <div id="ii1" class="int-item" tabindex="0" role="button" aria-label="View Electric skateboarding details" onclick="openModal('skating')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('skating')}" style="padding:22px;border-right:0.5px solid var(--border);cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Electric skateboarding</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">My main way of getting around Valencia. There's something about riding that clears the head better than anything else.</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">My main way of getting around Valencia. There's something about riding that clears the head better than anything else.</div>
                         <span class="tag-int">Skateboard</span>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div id="ii2" class="int-item" tabindex="0" role="button" aria-label="View Padel details" onclick="openModal('padel')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('padel')}" style="padding:22px;cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Padel</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Weekend sport. Fast, social, addictive. If you play — let's book a court.</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Weekend sport. Fast, social, addictive. If you play — let's book a court.</div>
                         <span class="tag-int">Padel</span>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
@@ -473,13 +472,13 @@
                 <div id="intRow2" style="display:grid;grid-template-columns:1fr 1fr;">
                     <div id="ii3" class="int-item" tabindex="0" role="button" aria-label="View Coffee culture details" onclick="openModal('coffee')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('coffee')}" style="padding:22px;border-right:0.5px solid var(--border);cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Coffee culture</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Not just a morning ritual. Origin, process, the cup. Valencia has good spots.</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Not just a morning ritual. Origin, process, the cup. Valencia has good spots.</div>
                         <span class="tag-int">Coffee</span>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div id="ii4" class="int-item" tabindex="0" role="button" aria-label="View Film photography details" onclick="openModal('film')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('film')}" style="padding:22px;cursor:pointer;">
                         <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Film photography</div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Slower, more intentional. Shooting film forces you to think before you click.</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Slower, more intentional. Shooting film forces you to think before you click.</div>
                         <span class="tag-int">Film photo</span>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
@@ -497,7 +496,7 @@
                 </div>
                 <div id="eduRow1" class="edu-row" tabindex="0" role="button" aria-label="View Master's degree details" onclick="openModal('masters')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('masters')}" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);cursor:pointer;">
                     <div id="el1" style="padding:22px 24px;border-right:0.5px solid var(--border);">
-                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Master's degree</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Master's degree</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Computer Science</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Sep 2022 – Jan 2024</div>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
@@ -512,7 +511,7 @@
                 </div>
                 <div id="eduRow2" class="edu-row" tabindex="0" role="button" aria-label="View Bachelor's degree details" onclick="openModal('bachelors')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('bachelors')}" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);cursor:pointer;">
                     <div id="el2" style="padding:22px 24px;border-right:0.5px solid var(--border);">
-                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Bachelor's degree</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Bachelor's degree</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Computer Science</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Sep 2018 – Jun 2022</div>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
@@ -527,7 +526,7 @@
                 </div>
                 <div id="eduRow3" class="edu-row" tabindex="0" role="button" aria-label="View High School details" onclick="openModal('highschool')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('highschool')}" style="display:grid;grid-template-columns:1fr 2.2fr;cursor:pointer;">
                     <div id="el3" style="padding:22px 24px;border-right:0.5px solid var(--border);">
-                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">High School</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">High School</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Physics & Mathematics</div>
                         <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">2014 – 2018</div>
                         <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
@@ -546,7 +545,7 @@
             <div id="contactSection" style="display:grid;grid-template-columns:1.2fr 1fr;border-bottom:0.5px solid var(--border);background:var(--bg-surface);">
                 <div id="contactLeft" style="padding:32px 24px;border-right:0.5px solid var(--border);background:var(--bg-surface);">
                     <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:800;color:var(--c-name);letter-spacing:-1px;line-height:1.1;margin-bottom:12px;">Let's work<br/>together</div>
-                    <div style="font-family:'DM Sans',sans-serif;font-size:11px;color:var(--c-btn);line-height:1.8;">Open to new roles, interesting collaborations,<br/>and conversations worth having.</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:11px;color:var(--c-muted);line-height:1.8;">Open to new roles, interesting collaborations,<br/>and conversations worth having.</div>
                 </div>
                 <div id="contactRight" style="padding:32px 24px;display:flex;flex-direction:column;gap:10px;justify-content:center;background:var(--bg-surface);">
                     <a href="mailto:mykhailo.yehorin@gmail.com" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-mail" style="font-size:14px;"></i>mykhailo.yehorin@gmail.com</a>
@@ -556,9 +555,8 @@
                 </div>
             </div>
 
-            <div style="padding:12px 24px;display:flex;justify-content:space-between;align-items:center;">
+            <div style="padding:12px 24px;">
                 <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-dimmer);">© 2026 Mykhailo Yehorin</span>
-                <span style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dimmer);">Valencia, Spain</span>
             </div>
 
         </div>
