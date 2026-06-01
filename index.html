@@ -246,6 +246,7 @@
     @media (max-width: 620px) {
         #heroTop { padding: 28px 16px 22px; }
         #heroName { font-size: 36px !important; letter-spacing: -1px !important; line-height: 1 !important; }
+        #heroPhoto { display: none; }
 
         #pillars { grid-template-columns: 1fr !important; }
         #p1, #p2 { border-right: none !important; border-bottom: 0.5px solid var(--border); }
@@ -304,15 +305,18 @@
             </div>
 
             <!-- HERO -->
-            <div id="heroTop" style="padding:44px 24px 32px;border-bottom:0.5px solid var(--border);">
-                <div id="heroName" style="font-family:'Playfair Display',serif;font-size:52px;font-weight:800;color:var(--c-name);letter-spacing:-2px;line-height:0.92;margin-bottom:22px;">
-                    Mykhailo<br/><span style="color:var(--c-accent);">Yehorin</span>
+            <div id="heroTop" style="padding:44px 24px 32px;border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:flex-start;gap:24px;">
+                <div>
+                    <div id="heroName" style="font-family:'Playfair Display',serif;font-size:52px;font-weight:800;color:var(--c-name);letter-spacing:-2px;line-height:0.92;margin-bottom:22px;">
+                        Mykhailo<br/><span style="color:var(--c-accent);">Yehorin</span>
+                    </div>
+                    <div style="height:2px;width:40px;background:var(--c-name);margin-bottom:18px;"></div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:13px;color:var(--c-muted);line-height:1.8;max-width:480px;">
+                        Lead Software Engineer with a product mindset — I build backend systems, grow engineering teams, and
+                        run an algorithmic trading platform on the side. Based in Valencia, Spain.
+                    </div>
                 </div>
-                <div style="height:2px;width:40px;background:var(--c-name);margin-bottom:18px;"></div>
-                <div style="font-family:'DM Sans',sans-serif;font-size:13px;color:var(--c-muted);line-height:1.75;max-width:480px;">
-                    Lead Software Engineer with a product mindset — I build backend systems, grow engineering teams, and
-                    run an algorithmic trading platform on the side. Based in Valencia, Spain.
-                </div>
+                <img id="heroPhoto" src="assets/my_photo.png" alt="Mykhailo Yehorin" style="width:120px;height:120px;border-radius:var(--border-radius-lg);object-fit:cover;flex-shrink:0;border:0.5px solid var(--border-strong);">
             </div>
 
             <!-- THREE PILLARS -->
