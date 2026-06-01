@@ -1,64 +1,102 @@
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Syne:wght@800&family=DM+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mykhailo Yehorin — Lead Software Engineer</title>
+    <meta name="description" content="Lead Software Engineer with a product mindset — Java, Spring, AWS, microservices. 7+ years across FinTech, DefenseTech, Retail & SaaS. Based in Valencia, Spain.">
+    <meta property="og:title" content="Mykhailo Yehorin — Lead Software Engineer">
+    <meta property="og:description" content="Lead Software Engineer with a product mindset — Java, Spring, AWS, microservices. Based in Valencia, Spain.">
+    <meta property="og:type" content="website">
+    <script>if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark');</script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Syne:wght@800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.33.0/dist/tabler-icons.min.css" rel="stylesheet">
+</head>
+<body>
 <style>
-    * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
+    :root {
+        --border-radius-lg: 14px;
+        --border-radius-md: 8px;
+        --bg-outer: #f0ede8;
+        --bg-surface: #fafaf7;
+        --border-strong: #e0ddd6;
+        --border: #e8e4dc;
+        --border-btn: #ddd;
+        --border-link: #eee;
+        --border-tag-work: #c8b4ff;
+        --border-tag-proj: #a8e090;
+        --c-name: #111;
+        --c-accent: #6c5ce7;
+        --c-muted: #888;
+        --c-dim: #bbb;
+        --c-dimmer: #ccc;
+        --c-btn: #aaa;
+        --c-status: #3a9e28;
+        --c-link: #555;
+        --bg-tag-work: #f0eeff;
+        --c-tag-work: #4a3d9e;
+        --bg-tag-proj: #edfde4;
+        --c-tag-proj: #2a6e1a;
     }
+
+    html.dark {
+        --bg-outer: #080808;
+        --bg-surface: #0c0c0c;
+        --border-strong: #1e1e1e;
+        --border: #1a1a1a;
+        --border-btn: #222;
+        --border-link: #1e1e1e;
+        --border-tag-work: #3d2d6e;
+        --border-tag-proj: #1e4d20;
+        --c-name: #f0f0f0;
+        --c-accent: #c8b4ff;
+        --c-muted: #555;
+        --c-dim: #333;
+        --c-dimmer: #2a2a2a;
+        --c-btn: #444;
+        --c-status: #d5ffbe;
+        --c-link: #444;
+        --bg-tag-work: #1c1530;
+        --c-tag-work: #c8b4ff;
+        --bg-tag-proj: #0d2010;
+        --c-tag-proj: #d5ffbe;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     .w {
         font-family: 'DM Sans', sans-serif;
-        background: #f0ede8;
+        background: var(--bg-outer);
         padding: 24px 0;
         min-height: 100%;
     }
 
-    .container {
-        max-width: 780px;
-        margin: 0 auto;
-        padding: 0 16px;
-    }
+    .container { max-width: 780px; margin: 0 auto; padding: 0 16px; }
 
-    .site {
-        border-radius: var(--border-radius-lg);
-        overflow: hidden;
-    }
+    .site { border-radius: var(--border-radius-lg); overflow: hidden; }
 
     .work-row {
         display: grid;
-        grid-template-columns:1fr 2.2fr;
-        border-bottom: 0.5px solid #e8e4dc;
+        grid-template-columns: 1fr 2.2fr;
+        border-bottom: 0.5px solid var(--border);
         cursor: pointer;
     }
-
-    .work-row:last-child {
-        border-bottom: none;
+    .work-row:last-child { border-bottom: none; }
+    .work-row:focus, .proj-row:focus {
+        outline: 2px solid var(--c-accent);
+        outline-offset: -2px;
     }
 
-    .wl {
-        padding: 22px 24px;
-        border-right: 0.5px solid #e8e4dc;
-    }
-
-    .wr-body {
-        padding: 22px 24px;
-    }
+    .wl { padding: 22px 24px; border-right: 0.5px solid var(--border); }
+    .wr-body { padding: 22px 24px; }
 
     .proj-row {
         display: grid;
-        grid-template-columns:1fr 2.2fr;
+        grid-template-columns: 1fr 2.2fr;
         cursor: pointer;
     }
-
-    .prl {
-        padding: 22px 24px;
-        border-right: 0.5px solid #e8e4dc;
-    }
-
-    .prb {
-        padding: 22px 24px;
-    }
+    .prl { padding: 22px 24px; border-right: 0.5px solid var(--border); }
+    .prb { padding: 22px 24px; }
 
     .click-hint {
         font-size: 9px;
@@ -66,6 +104,7 @@
         display: flex;
         align-items: center;
         gap: 4px;
+        color: var(--c-dim);
     }
 
     .theme-btn {
@@ -74,7 +113,7 @@
         gap: 6px;
         cursor: pointer;
         font-size: 10px;
-        border: 0.5px solid #ddd;
+        border: 0.5px solid var(--border-btn);
         padding: 4px 12px;
         border-radius: 20px;
         background: transparent;
@@ -87,24 +126,44 @@
         font-size: 9px;
         text-transform: uppercase;
         letter-spacing: 2.5px;
+        color: var(--c-dim);
+    }
+
+    .tag-work {
+        font-size: 9px;
+        padding: 2px 8px;
+        border-radius: 8px;
+        font-family: 'DM Sans', sans-serif;
+        background: var(--bg-tag-work);
+        color: var(--c-tag-work);
+        border: 0.5px solid var(--border-tag-work);
+    }
+
+    .tag-proj {
+        font-size: 9px;
+        padding: 2px 8px;
+        border-radius: 8px;
+        font-family: 'DM Sans', sans-serif;
+        background: var(--bg-tag-proj);
+        color: var(--c-tag-proj);
+        border: 0.5px solid var(--border-tag-proj);
     }
 
     .modal-backdrop {
         display: none;
         position: fixed;
         inset: 0;
-        background: rgba(0, 0, 0, 0.45);
+        background: rgba(0,0,0,0.45);
         z-index: 100;
         align-items: center;
         justify-content: center;
         padding: 20px;
     }
-
-    .modal-backdrop.open {
-        display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal-box {
+        background: var(--bg-surface);
+        border: 0.5px solid var(--border-strong);
         border-radius: var(--border-radius-lg);
         width: 100%;
         max-width: 580px;
@@ -116,6 +175,8 @@
 
     .modal-header {
         padding: 14px 20px;
+        background: var(--bg-surface);
+        border-bottom: 0.5px solid var(--border);
         display: flex;
         align-items: center;
         justify-content: space-between;
@@ -126,17 +187,19 @@
         width: 24px;
         height: 24px;
         border-radius: 50%;
-        border: 0.5px solid #ddd;
+        border: 0.5px solid var(--border-btn);
         display: flex;
         align-items: center;
         justify-content: center;
         cursor: pointer;
+        color: var(--c-btn);
     }
 
     .modal-body {
         padding: 24px;
         overflow-y: auto;
         flex: 1;
+        background: var(--bg-surface);
     }
 
     .modal-company {
@@ -145,575 +208,315 @@
         font-weight: 800;
         letter-spacing: -0.5px;
         margin-bottom: 4px;
+        color: var(--c-name);
     }
+    .modal-role { font-size: 11px; font-family: 'DM Sans', sans-serif; margin-bottom: 3px; color: var(--c-accent); }
+    .modal-period { font-size: 10px; font-family: 'DM Sans', sans-serif; margin-bottom: 18px; color: var(--c-dim); }
+    .modal-domain { font-family: 'Syne', sans-serif; font-size: 9px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; color: var(--c-dim); }
+    .modal-rule { height: 1.5px; width: 32px; margin-bottom: 16px; background: var(--c-name); }
+    .modal-desc { font-size: 11px; font-family: 'DM Sans', sans-serif; line-height: 1.85; margin-bottom: 14px; color: var(--c-muted); }
+    .modal-bullets { list-style: none; padding: 0; margin-bottom: 16px; }
+    .modal-bullets li { font-size: 10px; font-family: 'DM Sans', sans-serif; line-height: 1.75; padding: 4px 0 4px 14px; position: relative; color: var(--c-muted); }
+    .modal-bullets li:before { content: "—"; position: absolute; left: 0; }
+    .modal-tags { display: flex; gap: 5px; flex-wrap: wrap; }
 
-    .modal-role {
-        font-size: 11px;
-        font-family: 'DM Sans', sans-serif;
-        margin-bottom: 3px;
-    }
+    @media (max-width: 620px) {
+        #heroTop { padding: 28px 16px 22px; }
+        #heroName { font-size: 36px !important; letter-spacing: -1px !important; line-height: 1 !important; }
 
-    .modal-period {
-        font-size: 10px;
-        font-family: 'DM Sans', sans-serif;
-        margin-bottom: 18px;
-    }
+        #pillars { grid-template-columns: 1fr !important; }
+        #p1, #p2 { border-right: none !important; border-bottom: 0.5px solid var(--border); }
 
-    .modal-domain {
-        font-family: 'Syne', sans-serif;
-        font-size: 9px;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        margin-bottom: 12px;
-    }
+        .work-row { grid-template-columns: 1fr; }
+        .wl { border-right: none; padding: 16px 16px 8px; }
+        .wr-body { padding: 0 16px 16px; }
+        .click-hint { display: none; }
 
-    .modal-rule {
-        height: 1.5px;
-        width: 32px;
-        margin-bottom: 16px;
-    }
+        .proj-row { grid-template-columns: 1fr; }
+        .prl { border-right: none; padding: 16px 16px 8px; }
+        .prb { padding: 0 16px 16px; }
 
-    .modal-desc {
-        font-size: 11px;
-        font-family: 'DM Sans', sans-serif;
-        line-height: 1.85;
-        margin-bottom: 14px;
-    }
+        #intRow1, #intRow2 { grid-template-columns: 1fr !important; }
+        #ii1, #ii3 { border-right: none !important; border-bottom: 0.5px solid var(--border); }
 
-    .modal-bullets {
-        list-style: none;
-        padding: 0;
-        margin-bottom: 16px;
-    }
+        #eduRow1, #eduRow2, #eduRow3 { grid-template-columns: 1fr !important; }
+        #el1, #el2, #el3 { border-right: none !important; border-bottom: 0.5px solid var(--border); }
 
-    .modal-bullets li {
-        font-size: 10px;
-        font-family: 'DM Sans', sans-serif;
-        line-height: 1.75;
-        padding: 4px 0 4px 14px;
-        position: relative;
-    }
+        #contactSection { grid-template-columns: 1fr !important; }
+        #contactLeft { border-right: none !important; padding: 24px 16px 16px !important; }
+        #contactRight { padding: 0 16px 24px !important; }
 
-    .modal-bullets li:before {
-        content: "—";
-        position: absolute;
-        left: 0;
-    }
+        #statusBar { flex-direction: column; align-items: flex-start; gap: 6px; }
+        #workHead { padding: 14px 16px; flex-wrap: wrap; gap: 4px; }
+        #workSub { font-size: 9px !important; }
 
-    .modal-tags {
-        display: flex;
-        gap: 5px;
-        flex-wrap: wrap;
-    }
-
-    .dtag {
-        font-size: 9px;
-        padding: 2px 9px;
-        border-radius: 8px;
-        font-family: 'DM Sans', sans-serif;
+        .modal-backdrop { padding: 12px; }
+        .modal-body { padding: 16px; }
     }
 </style>
 
-<div class="w" id="outerWrap">
+<div class="w">
     <div class="container">
 
-        <div class="modal-backdrop" id="modalBackdrop" onclick="handleBackdropClick(event)">
-            <div class="modal-box" id="modalBox" style="background:#fafaf7;border:0.5px solid #e0ddd6;">
-                <div class="modal-header" id="modalHeader"
-                     style="background:#fafaf7;border-bottom:0.5px solid #e8e4dc;">
-                    <span id="modalTitle" class="modal-company" style="color:#111;"></span>
-                    <div class="modal-close" id="modalClose" onclick="closeModal()"><i class="ti ti-x"
-                                                                                       style="font-size:12px;color:#aaa;"></i>
+        <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="handleBackdropClick(event)">
+            <div class="modal-box">
+                <div class="modal-header">
+                    <span id="modalTitle" class="modal-company"></span>
+                    <div class="modal-close" id="modalClose" onclick="closeModal()" aria-label="Close">
+                        <i class="ti ti-x" style="font-size:12px;"></i>
                     </div>
                 </div>
-                <div class="modal-body" id="modalBody" style="background:#fafaf7;"></div>
+                <div class="modal-body" id="modalBody"></div>
             </div>
         </div>
 
-        <div class="site" id="site" style="border:0.5px solid #e0ddd6;background:#fafaf7;">
+        <div class="site" style="border:0.5px solid var(--border-strong);background:var(--bg-surface);">
 
             <!-- NAV -->
-            <div id="nav"
-                 style="padding:14px 24px;border-bottom:0.5px solid #e8e4dc;display:flex;justify-content:space-between;align-items:center;">
-                <span id="logo"
-                      style="font-family:'Playfair Display',serif;font-size:15px;font-weight:800;letter-spacing:-0.5px;color:#111;">my</span>
-                <div class="theme-btn" id="themeBtn" onclick="toggleTheme()">
-                    <i class="ti ti-moon" id="ico" style="font-size:12px;color:#aaa;"></i>
-                    <span id="tt" style="color:#aaa;">Dark</span>
+            <div style="padding:14px 24px;border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-family:'Playfair Display',serif;font-size:15px;font-weight:800;letter-spacing:-0.5px;color:var(--c-name);">my</span>
+                <div class="theme-btn" onclick="toggleTheme()">
+                    <i class="ti ti-moon" id="ico" style="font-size:12px;color:var(--c-btn);"></i>
+                    <span id="tt" style="color:var(--c-btn);">Dark</span>
                 </div>
             </div>
 
             <!-- HERO -->
-            <div id="heroTop" style="padding:44px 24px 32px;border-bottom:0.5px solid #e8e4dc;">
-                <div id="heroName"
-                     style="font-family:'Playfair Display',serif;font-size:52px;font-weight:800;color:#111;letter-spacing:-2px;line-height:0.92;margin-bottom:22px;">
-                    Mykhailo<br/><span id="heroAccent" style="color:#6c5ce7;">Yehorin</span></div>
-                <div id="heroRule" style="height:2px;width:40px;background:#111;margin-bottom:18px;"></div>
-                <div id="heroTagline"
-                     style="font-family:'DM Sans',sans-serif;font-size:13px;color:#888;line-height:1.75;max-width:480px;">
+            <div id="heroTop" style="padding:44px 24px 32px;border-bottom:0.5px solid var(--border);">
+                <div id="heroName" style="font-family:'Playfair Display',serif;font-size:52px;font-weight:800;color:var(--c-name);letter-spacing:-2px;line-height:0.92;margin-bottom:22px;">
+                    Mykhailo<br/><span style="color:var(--c-accent);">Yehorin</span>
+                </div>
+                <div style="height:2px;width:40px;background:var(--c-name);margin-bottom:18px;"></div>
+                <div style="font-family:'DM Sans',sans-serif;font-size:13px;color:var(--c-muted);line-height:1.75;max-width:480px;">
                     Lead Software Engineer with a product mindset — I build backend systems, grow engineering teams, and
                     run an algorithmic trading platform on the side. Based in Valencia, Spain.
                 </div>
             </div>
 
             <!-- THREE PILLARS -->
-            <div id="pillars" style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:0.5px solid #e8e4dc;">
-                <div id="p1" style="padding:22px;border-right:0.5px solid #e8e4dc;">
-                    <div id="pl1" class="sec-label" style="color:#bbb;margin-bottom:12px;">Work & Career</div>
-                    <div id="pn1"
-                         style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:7px;">
-                        Lead Engineer
-                    </div>
-                    <div id="pd1"
-                         style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.7;margin-bottom:12px;">
-                        Team Lead + Tech Lead. 7+ years across FinTech, DefenseTech, Retail & SaaS. Product mindset.
-                    </div>
+            <div id="pillars" style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:0.5px solid var(--border);">
+                <div id="p1" style="padding:22px;border-right:0.5px solid var(--border);">
+                    <div class="sec-label" style="margin-bottom:12px;">Work & Career</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:7px;">Lead Engineer</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">Team Lead + Tech Lead. 7+ years across FinTech, DefenseTech, Retail & SaaS. Product mindset.</div>
                     <div style="display:flex;gap:4px;flex-wrap:wrap;">
-                        <span id="pw1"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Java 21</span>
-                        <span id="pw2"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Spring</span>
-                        <span id="pw3"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">AWS</span>
-                        <span id="pw4"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Team Lead</span>
+                        <span class="tag-work">Java 21</span><span class="tag-work">Spring</span><span class="tag-work">AWS</span><span class="tag-work">Team Lead</span>
                     </div>
                 </div>
-                <div id="p2" style="padding:22px;border-right:0.5px solid #e8e4dc;">
-                    <div id="pl2" class="sec-label" style="color:#bbb;margin-bottom:12px;">Personal Projects</div>
-                    <div id="pn2"
-                         style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:7px;">
-                        QuantEdge Systems
-                    </div>
-                    <div id="pd2"
-                         style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.7;margin-bottom:12px;">
-                        Production-grade algo-trading platform. Quant, SMC & tech-analysis strategies. Forex & crypto.
-                    </div>
+                <div id="p2" style="padding:22px;border-right:0.5px solid var(--border);">
+                    <div class="sec-label" style="margin-bottom:12px;">Personal Projects</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:7px;">QuantEdge Systems</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">Production-grade algo-trading platform. Quant, SMC & tech-analysis strategies. Forex & crypto.</div>
                     <div style="display:flex;gap:4px;flex-wrap:wrap;">
-                        <span id="pg1"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">Quant</span>
-                        <span id="pg2"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">SMC</span>
-                        <span id="pg3"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">Forex · Crypto</span>
+                        <span class="tag-proj">Quant</span><span class="tag-proj">SMC</span><span class="tag-proj">Forex · Crypto</span>
                     </div>
                 </div>
                 <div id="p3" style="padding:22px;">
-                    <div id="pl3" class="sec-label" style="color:#bbb;margin-bottom:12px;">Life & Interests</div>
-                    <div id="pn3"
-                         style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:7px;">
-                        Beyond the screen
-                    </div>
-                    <div id="pd3"
-                         style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.7;margin-bottom:12px;">
-                        Electric skateboarding, padel, specialty coffee. Occasionally shooting film.
-                    </div>
+                    <div class="sec-label" style="margin-bottom:12px;">Life & Interests</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:7px;">Beyond the screen</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.7;margin-bottom:12px;">Electric skateboarding, padel, specialty coffee. Occasionally shooting film.</div>
                     <div style="display:flex;gap:4px;flex-wrap:wrap;">
-                        <span id="pi1"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Padel</span>
-                        <span id="pi2"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Skate</span>
-                        <span id="pi3"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Coffee</span>
-                        <span id="pi4"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Film</span>
+                        <span class="tag-work">Padel</span><span class="tag-work">Skate</span><span class="tag-work">Coffee</span><span class="tag-work">Film</span>
                     </div>
                 </div>
             </div>
 
             <!-- WORK -->
-            <div id="workSection" style="border-bottom:0.5px solid #e8e4dc;">
-                <div id="workHead"
-                     style="padding:18px 24px;border-bottom:0.5px solid #e8e4dc;display:flex;align-items:baseline;gap:12px;">
-                    <span id="workTitle" class="sec-label" style="color:#bbb;">Work & Career</span>
-                    <span id="workSub" style="font-family:'DM Sans',sans-serif;font-size:10px;color:#ccc;">Java 21 · Spring · Microservices · AWS · Kafka · Docker · Terraform</span>
+            <div id="workSection" style="border-bottom:0.5px solid var(--border);">
+                <div id="workHead" style="padding:18px 24px;border-bottom:0.5px solid var(--border);display:flex;align-items:baseline;gap:12px;">
+                    <span class="sec-label">Work & Career</span>
+                    <span id="workSub" style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-dimmer);">Java 21 · Spring · Microservices · AWS · Kafka · Docker · Terraform</span>
                 </div>
-                <div class="work-row" id="wr1" onclick="openModal('dripify')">
-                    <div class="wl" id="wl1">
-                        <div id="wco1"
-                             style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:4px;">
-                            Dripify
-                        </div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:#6c5ce7;margin-bottom:3px;">
-                            Lead Software Engineer
-                        </div>
-                        <div id="wy1"
-                             style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;margin-bottom:8px;">Jul
-                            2025 – present
-                        </div>
-                        <div class="click-hint" id="ch1"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span
-                                style="font-family:'DM Sans',sans-serif;color:#bbb;">View details</span></div>
+                <div class="work-row" tabindex="0" role="button" aria-label="View Dripify details" onclick="openModal('dripify')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('dripify')}">
+                    <div class="wl">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Dripify</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Lead Software Engineer</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Jul 2025 – present</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div class="wr-body">
-                        <div id="wd1"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.8;margin-bottom:12px;">
-                            Lead Software Engineer at a B2B SaaS platform. Technical leadership, architecture decisions,
-                            and team growth. Previously Senior Java Engineer at the same company.
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="wt1a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Java</span><span
-                                id="wt1b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Microservices</span><span
-                                id="wt1c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Team Lead</span><span
-                                id="wt1d"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">SaaS · B2B</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Lead Software Engineer at a B2B SaaS platform. Technical leadership, architecture decisions, and team growth. Previously Senior Java Engineer at the same company.</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Java</span><span class="tag-work">Microservices</span><span class="tag-work">Team Lead</span><span class="tag-work">SaaS · B2B</span>
                         </div>
                     </div>
                 </div>
-                <div class="work-row" id="wr2" onclick="openModal('cloudworks')">
-                    <div class="wl" id="wl2">
-                        <div id="wco2"
-                             style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:4px;">
-                            Cloud Works
-                        </div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:#aaa;margin-bottom:3px;">
-                            Senior Java Engineer
-                        </div>
-                        <div id="wy2"
-                             style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;margin-bottom:8px;">May
-                            2022 – Apr 2025 · 3 yrs
-                        </div>
-                        <div class="click-hint" id="ch2"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span
-                                style="font-family:'DM Sans',sans-serif;color:#bbb;">View details</span></div>
+                <div class="work-row" tabindex="0" role="button" aria-label="View Cloud Works details" onclick="openModal('cloudworks')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('cloudworks')}">
+                    <div class="wl">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Cloud Works</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-btn);margin-bottom:3px;">Senior Java Engineer</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">May 2022 – Apr 2025 · 3 yrs</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div class="wr-body">
-                        <div id="wd2"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.8;margin-bottom:12px;">
-                            Senior backend engineer on an international retail management system. Optimised SQL queries
-                            (5–10M rows), reduced import runtimes 10×, implemented Resilience4j across 18 services.
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="wt2a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Java</span><span
-                                id="wt2b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Resilience4j</span><span
-                                id="wt2c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">AWS</span><span
-                                id="wt2d"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Retail</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Senior backend engineer on an international retail management system. Optimised SQL queries (5–10M rows), reduced import runtimes 10×, implemented Resilience4j across 18 services.</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Java</span><span class="tag-work">Resilience4j</span><span class="tag-work">AWS</span><span class="tag-work">Retail</span>
                         </div>
                     </div>
                 </div>
-                <div class="work-row" id="wr3" onclick="openModal('focusinvest')">
-                    <div class="wl" id="wl3">
-                        <div id="wco3"
-                             style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:4px;">
-                            Focus Invest
-                        </div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:#aaa;margin-bottom:3px;">Java
-                            Engineer & Co-Founder
-                        </div>
-                        <div id="wy3"
-                             style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;margin-bottom:8px;">Dec
-                            2021 – May 2022 · 6 mos
-                        </div>
-                        <div class="click-hint" id="ch3"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span
-                                style="font-family:'DM Sans',sans-serif;color:#bbb;">View details</span></div>
+                <div class="work-row" tabindex="0" role="button" aria-label="View Focus Invest details" onclick="openModal('focusinvest')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('focusinvest')}">
+                    <div class="wl">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Focus Invest</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-btn);margin-bottom:3px;">Java Engineer & Co-Founder</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Dec 2021 – May 2022 · 6 mos</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div class="wr-body">
-                        <div id="wd3"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.8;margin-bottom:12px;">
-                            Co-founded a fintech startup for investment asset aggregation. Built backend from scratch
-                            using hexagonal architecture, integrated broker APIs (Binance, Interactive Brokers, ByBit).
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="wt3a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Java</span><span
-                                id="wt3b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Hexagonal arch</span><span
-                                id="wt3c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">FinTech</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Co-founded a fintech startup for investment asset aggregation. Built backend from scratch using hexagonal architecture, integrated broker APIs (Binance, Interactive Brokers, ByBit).</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Java</span><span class="tag-work">Hexagonal arch</span><span class="tag-work">FinTech</span>
                         </div>
                     </div>
                 </div>
-                <div class="work-row" id="wr4" onclick="openModal('defensetech')" style="border-bottom:none;">
-                    <div class="wl" id="wl4">
-                        <div id="wco4"
-                             style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:4px;">
-                            DefenseTech NDA
-                        </div>
-                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:#aaa;margin-bottom:3px;">Lead
-                            SE → Java Developer
-                        </div>
-                        <div id="wy4"
-                             style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;margin-bottom:8px;">Dec
-                            2018 – Dec 2021 · 3 yrs
-                        </div>
-                        <div class="click-hint" id="ch4"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span
-                                style="font-family:'DM Sans',sans-serif;color:#bbb;">View details</span></div>
+                <div class="work-row" tabindex="0" role="button" aria-label="View DefenseTech details" onclick="openModal('defensetech')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('defensetech')}" style="border-bottom:none;">
+                    <div class="wl">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">DefenseTech NDA</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-btn);margin-bottom:3px;">Lead SE → Java Developer</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Dec 2018 – Dec 2021 · 3 yrs</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div class="wr-body">
-                        <div id="wd4"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.8;margin-bottom:12px;">
-                            Backend for C2/C4ISR-class NATO-standard military systems. Battlefield decision support,
-                            artillery calculations, situational awareness. Demonstrated to Ukrainian MOD and NATO
-                            observers.
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="wt4a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Java</span><span
-                                id="wt4b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">C4ISR</span><span
-                                id="wt4c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">DefenseTech</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Backend for C2/C4ISR-class NATO-standard military systems. Battlefield decision support, artillery calculations, situational awareness. Demonstrated to Ukrainian MOD and NATO observers.</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Java</span><span class="tag-work">C4ISR</span><span class="tag-work">DefenseTech</span>
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- STATUS BAR -->
-            <div id="statusBar"
-                 style="padding:11px 24px;border-bottom:0.5px solid #e8e4dc;display:flex;justify-content:space-between;align-items:center;">
+            <div id="statusBar" style="padding:11px 24px;border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;">
                 <div style="display:flex;gap:16px;align-items:center;">
                     <div style="display:flex;align-items:center;gap:6px;">
-                        <span id="sDot"
-                              style="width:5px;height:5px;border-radius:50%;background:#3a9e28;display:inline-block;"></span>
-                        <span id="sText" style="font-family:'DM Sans',sans-serif;font-size:10px;color:#bbb;">Open to new roles · Remote & B2B</span>
+                        <span style="width:5px;height:5px;border-radius:50%;background:var(--c-status);display:inline-block;"></span>
+                        <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-dim);">Open to new roles · Remote & B2B</span>
                     </div>
-                    <span id="sLoc"
-                          style="font-family:'DM Sans',sans-serif;font-size:10px;color:#ccc;">Valencia, Spain</span>
+                    <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-dimmer);">Valencia, Spain</span>
                 </div>
-                <span id="sCta"
-                      style="font-family:'DM Sans',sans-serif;font-size:10px;color:#6c5ce7;border-bottom:0.5px solid #6c5ce7;padding-bottom:1px;cursor:pointer;">→ Let's talk</span>
+                <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);border-bottom:0.5px solid var(--c-accent);padding-bottom:1px;cursor:pointer;" onclick="document.getElementById('contactSection').scrollIntoView({behavior:'smooth'})">→ Let's talk</span>
             </div>
 
             <!-- PROJECTS -->
-            <div id="projSection" style="border-bottom:0.5px solid #e8e4dc;">
-                <div id="projHead" style="padding:18px 24px;border-bottom:0.5px solid #e8e4dc;">
-                    <span id="projTitle" class="sec-label" style="color:#bbb;">Personal Projects</span>
+            <div id="projSection" style="border-bottom:0.5px solid var(--border);">
+                <div style="padding:18px 24px;border-bottom:0.5px solid var(--border);">
+                    <span class="sec-label">Personal Projects</span>
                 </div>
-                <div class="proj-row" id="pr1" onclick="openModal('quantedge')">
-                    <div class="prl" id="prl1">
-                        <div id="prn1"
-                             style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:4px;">
-                            QuantEdge Systems
+                <div class="proj-row" tabindex="0" role="button" aria-label="View QuantEdge Systems details" onclick="openModal('quantedge')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('quantedge')}">
+                    <div class="prl">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:var(--c-name);margin-bottom:4px;">QuantEdge Systems</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-status);margin-bottom:3px;display:flex;align-items:center;gap:5px;">
+                            <span style="width:5px;height:5px;border-radius:50%;background:var(--c-status);display:inline-block;"></span>In production
                         </div>
-                        <div id="prs1"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#3a9e28;margin-bottom:3px;display:flex;align-items:center;gap:5px;">
-                            <span style="width:5px;height:5px;border-radius:50%;background:#3a9e28;display:inline-block;"></span>In
-                            production
-                        </div>
-                        <div id="pry1"
-                             style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;margin-bottom:8px;">Apr
-                            2025 – present
-                        </div>
-                        <div class="click-hint" id="pch1"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span
-                                style="font-family:'DM Sans',sans-serif;color:#bbb;">View details</span></div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);margin-bottom:8px;">Apr 2025 – present</div>
+                        <div class="click-hint"><i class="ti ti-arrow-right" style="font-size:10px;"></i><span>View details</span></div>
                     </div>
                     <div class="prb">
-                        <div id="prd1"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.8;margin-bottom:12px;">
-                            Production-grade algorithmic trading platform for forex and crypto. Modular architecture
-                            with multiple strategy engines: quant models, SMC, and technical analysis.
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="prg1"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">Java</span><span
-                                id="prg2"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">Quant strategies</span><span
-                                id="prg3"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">SMC</span><span
-                                id="prg4"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#edfde4;color:#2a6e1a;border:0.5px solid #a8e090;font-family:'DM Sans',sans-serif;">Risk management</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.8;margin-bottom:12px;">Production-grade algorithmic trading platform for forex and crypto. Modular architecture with multiple strategy engines: quant models, SMC, and technical analysis.</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-proj">Java</span><span class="tag-proj">Quant strategies</span><span class="tag-proj">SMC</span><span class="tag-proj">Risk management</span>
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- LIFE & INTERESTS -->
-            <div id="intSection" style="border-bottom:0.5px solid #e8e4dc;">
-                <div id="intHead" style="padding:18px 24px;border-bottom:0.5px solid #e8e4dc;">
-                    <span id="intTitle" class="sec-label" style="color:#bbb;">Life & Interests</span>
+            <div id="intSection" style="border-bottom:0.5px solid var(--border);">
+                <div style="padding:18px 24px;border-bottom:0.5px solid var(--border);">
+                    <span class="sec-label">Life & Interests</span>
                 </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:0.5px solid #e8e4dc;">
-                    <div id="ii1" style="padding:22px;border-right:0.5px solid #e8e4dc;">
-                        <div id="iin1"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:6px;">
-                            Electric skateboarding
-                        </div>
-                        <div id="iid1"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.75;margin-bottom:12px;">
-                            My main way of getting around Valencia. There's something about riding that clears the head
-                            better than anything else.
-                        </div>
-                        <span id="ic1"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Skateboard</span>
+                <div id="intRow1" style="display:grid;grid-template-columns:1fr 1fr;border-bottom:0.5px solid var(--border);">
+                    <div id="ii1" style="padding:22px;border-right:0.5px solid var(--border);">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Electric skateboarding</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">My main way of getting around Valencia. There's something about riding that clears the head better than anything else.</div>
+                        <span class="tag-work">Skateboard</span>
                     </div>
                     <div id="ii2" style="padding:22px;">
-                        <div id="iin2"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:6px;">
-                            Padel
-                        </div>
-                        <div id="iid2"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.75;margin-bottom:12px;">
-                            Weekend sport. Fast, social, addictive. If you play — let's book a court.
-                        </div>
-                        <span id="ic2"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Padel</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Padel</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Weekend sport. Fast, social, addictive. If you play — let's book a court.</div>
+                        <span class="tag-work">Padel</span>
                     </div>
                 </div>
-                <div style="display:grid;grid-template-columns:1fr 1fr;">
-                    <div id="ii3" style="padding:22px;border-right:0.5px solid #e8e4dc;">
-                        <div id="iin3"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:6px;">
-                            Coffee culture
-                        </div>
-                        <div id="iid3"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.75;margin-bottom:12px;">
-                            Not just a morning ritual. Origin, process, the cup. Valencia has good spots.
-                        </div>
-                        <span id="ic3"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Coffee</span>
+                <div id="intRow2" style="display:grid;grid-template-columns:1fr 1fr;">
+                    <div id="ii3" style="padding:22px;border-right:0.5px solid var(--border);">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Coffee culture</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Not just a morning ritual. Origin, process, the cup. Valencia has good spots.</div>
+                        <span class="tag-work">Coffee</span>
                     </div>
                     <div id="ii4" style="padding:22px;">
-                        <div id="iin4"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:6px;">
-                            Film photography
-                        </div>
-                        <div id="iid4"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;line-height:1.75;margin-bottom:12px;">
-                            Slower, more intentional. Shooting film forces you to think before you click.
-                        </div>
-                        <span id="ic4"
-                              style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Film photo</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:6px;">Film photography</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);line-height:1.75;margin-bottom:12px;">Slower, more intentional. Shooting film forces you to think before you click.</div>
+                        <span class="tag-work">Film photo</span>
                     </div>
                 </div>
             </div>
 
             <!-- EDUCATION -->
-            <div id="eduSection" style="border-bottom:0.5px solid #e8e4dc;">
-                <div id="eduHead" style="padding:18px 24px;border-bottom:0.5px solid #e8e4dc;">
-                    <span id="eduTitle" class="sec-label" style="color:#bbb;">Education</span>
+            <div id="eduSection" style="border-bottom:0.5px solid var(--border);">
+                <div style="padding:18px 24px;border-bottom:0.5px solid var(--border);">
+                    <span class="sec-label">Education</span>
                 </div>
-                <div style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid #e8e4dc;">
-                    <div id="el1" style="padding:22px 24px;border-right:0.5px solid #e8e4dc;">
-                        <div id="eun1"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:4px;">
-                            Master's degree
-                        </div>
-                        <div id="ede1"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#6c5ce7;margin-bottom:3px;">
-                            Computer Science
-                        </div>
-                        <div id="eyr1" style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;">Sep 2022 – Jan
-                            2024
-                        </div>
+                <div id="eduRow1" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);">
+                    <div id="el1" style="padding:22px 24px;border-right:0.5px solid var(--border);">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Master's degree</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Computer Science</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);">Sep 2022 – Jan 2024</div>
                     </div>
                     <div style="padding:22px 24px;">
-                        <div id="efull1"
-                             style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:#111;margin-bottom:5px;">
-                            State University of Information and Communication Technologies
-                        </div>
-                        <div id="esub1"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;margin-bottom:10px;">
-                            Grade: A (Excellent)
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="etag1a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Computer Science</span><span
-                                id="etag1b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Master's</span><span
-                                id="etag1c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Grade A</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--c-name);margin-bottom:5px;">State University of Information and Communication Technologies</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);margin-bottom:10px;">Grade: A (Excellent)</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Computer Science</span><span class="tag-work">Master's</span><span class="tag-work">Grade A</span>
                         </div>
                     </div>
                 </div>
-                <div style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid #e8e4dc;">
-                    <div id="el2" style="padding:22px 24px;border-right:0.5px solid #e8e4dc;">
-                        <div id="eun2"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:4px;">
-                            Bachelor's degree
-                        </div>
-                        <div id="ede2"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#6c5ce7;margin-bottom:3px;">
-                            Computer Science
-                        </div>
-                        <div id="eyr2" style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;">Sep 2018 – Jun
-                            2022
-                        </div>
+                <div id="eduRow2" style="display:grid;grid-template-columns:1fr 2.2fr;border-bottom:0.5px solid var(--border);">
+                    <div id="el2" style="padding:22px 24px;border-right:0.5px solid var(--border);">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">Bachelor's degree</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Computer Science</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);">Sep 2018 – Jun 2022</div>
                     </div>
                     <div style="padding:22px 24px;">
-                        <div id="efull2"
-                             style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:#111;margin-bottom:5px;">
-                            State University of Information and Communication Technologies
-                        </div>
-                        <div id="esub2"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;margin-bottom:10px;">
-                            Algorithms, Data Structures
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="etag2a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Computer Science</span><span
-                                id="etag2b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Bachelor's</span><span
-                                id="etag2c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Algorithms</span><span
-                                id="etag2d"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Data Structures</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--c-name);margin-bottom:5px;">State University of Information and Communication Technologies</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);margin-bottom:10px;">Algorithms, Data Structures</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Computer Science</span><span class="tag-work">Bachelor's</span><span class="tag-work">Algorithms</span><span class="tag-work">Data Structures</span>
                         </div>
                     </div>
                 </div>
-                <div style="display:grid;grid-template-columns:1fr 2.2fr;">
-                    <div id="el3" style="padding:22px 24px;border-right:0.5px solid #e8e4dc;">
-                        <div id="eun3"
-                             style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#111;margin-bottom:4px;">
-                            High School
-                        </div>
-                        <div id="ede3"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#6c5ce7;margin-bottom:3px;">
-                            Physics & Mathematics
-                        </div>
-                        <div id="eyr3" style="font-family:'DM Sans',sans-serif;font-size:9px;color:#bbb;">2014 – 2018
-                        </div>
+                <div id="eduRow3" style="display:grid;grid-template-columns:1fr 2.2fr;">
+                    <div id="el3" style="padding:22px 24px;border-right:0.5px solid var(--border);">
+                        <div style="font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--c-name);margin-bottom:4px;">High School</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-accent);margin-bottom:3px;">Physics & Mathematics</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dim);">2014 – 2018</div>
                     </div>
                     <div style="padding:22px 24px;">
-                        <div id="efull3"
-                             style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:#111;margin-bottom:5px;">
-                            Physics & Mathematics Lyceum
-                        </div>
-                        <div id="esub3"
-                             style="font-family:'DM Sans',sans-serif;font-size:10px;color:#888;margin-bottom:10px;">
-                            Specialisation in physics and mathematics
-                        </div>
-                        <div style="display:flex;gap:4px;flex-wrap:wrap;"><span id="etag3a"
-                                                                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Mathematics</span><span
-                                id="etag3b"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">Physics</span><span
-                                id="etag3c"
-                                style="font-size:9px;padding:2px 8px;border-radius:8px;background:#f0eeff;color:#4a3d9e;border:0.5px solid #c8b4ff;font-family:'DM Sans',sans-serif;">High School</span>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;color:var(--c-name);margin-bottom:5px;">Physics & Mathematics Lyceum</div>
+                        <div style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-muted);margin-bottom:10px;">Specialisation in physics and mathematics</div>
+                        <div style="display:flex;gap:4px;flex-wrap:wrap;">
+                            <span class="tag-work">Mathematics</span><span class="tag-work">Physics</span><span class="tag-work">High School</span>
                         </div>
                     </div>
                 </div>
             </div>
 
             <!-- CONTACT -->
-            <div id="contactSection"
-                 style="display:grid;grid-template-columns:1.2fr 1fr;border-bottom:0.5px solid #e8e4dc;background:#fafaf7;">
-                <div id="contactLeft" style="padding:32px 24px;border-right:0.5px solid #e8e4dc;background:#fafaf7;">
-                    <div id="ctTitle"
-                         style="font-family:'Playfair Display',serif;font-size:26px;font-weight:800;color:#111;letter-spacing:-1px;line-height:1.1;margin-bottom:12px;">
-                        Let's work<br/>together
-                    </div>
-                    <div id="ctSub" style="font-family:'DM Sans',sans-serif;font-size:11px;color:#aaa;line-height:1.8;">
-                        Open to new roles, interesting collaborations,<br/>and conversations worth having.
-                    </div>
+            <div id="contactSection" style="display:grid;grid-template-columns:1.2fr 1fr;border-bottom:0.5px solid var(--border);background:var(--bg-surface);">
+                <div id="contactLeft" style="padding:32px 24px;border-right:0.5px solid var(--border);background:var(--bg-surface);">
+                    <div style="font-family:'Playfair Display',serif;font-size:26px;font-weight:800;color:var(--c-name);letter-spacing:-1px;line-height:1.1;margin-bottom:12px;">Let's work<br/>together</div>
+                    <div style="font-family:'DM Sans',sans-serif;font-size:11px;color:var(--c-btn);line-height:1.8;">Open to new roles, interesting collaborations,<br/>and conversations worth having.</div>
                 </div>
-                <div id="contactRight"
-                     style="padding:32px 24px;display:flex;flex-direction:column;gap:10px;justify-content:center;background:#fafaf7;">
-                    <div id="cl1"
-                         style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid #eee;color:#555;">
-                        <i class="ti ti-mail" style="font-size:14px;"></i>mykhailo.yehorin@gmail.com
-                    </div>
-                    <a href="https://www.linkedin.com/in/mykhailoyehorin/" id="cl2"
-                       style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid #eee;color:#555;text-decoration:none;"><i
-                            class="ti ti-brand-linkedin" style="font-size:14px;"></i>linkedin.com/in/mykhailoyehorin</a>
-                    <a href="https://github.com/mihailegorin" id="cl3"
-                       style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid #eee;color:#555;text-decoration:none;"><i
-                            class="ti ti-brand-github" style="font-size:14px;"></i>github.com/mihailegorin</a>
-                    <a href="https://t.me/hail_mi" id="cl4"
-                       style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid #eee;color:#555;text-decoration:none;"><i
-                            class="ti ti-brand-telegram" style="font-size:14px;"></i>t.me/hail_mi</a>
+                <div id="contactRight" style="padding:32px 24px;display:flex;flex-direction:column;gap:10px;justify-content:center;background:var(--bg-surface);">
+                    <a href="mailto:mykhailo.yehorin@gmail.com" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-mail" style="font-size:14px;"></i>mykhailo.yehorin@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/mykhailoyehorin/" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-linkedin" style="font-size:14px;"></i>linkedin.com/in/mykhailoyehorin</a>
+                    <a href="https://github.com/mihailegorin" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-github" style="font-size:14px;"></i>github.com/mihailegorin</a>
+                    <a href="https://t.me/hail_mi" style="font-family:'DM Sans',sans-serif;font-size:11px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--border-link);color:var(--c-link);text-decoration:none;"><i class="ti ti-brand-telegram" style="font-size:14px;"></i>t.me/hail_mi</a>
                 </div>
             </div>
 
-            <div id="footer" style="padding:12px 24px;display:flex;justify-content:space-between;align-items:center;">
-                <span id="ftL" style="font-family:'DM Sans',sans-serif;font-size:10px;color:#ccc;">© 2026 Mykhailo Yehorin</span>
-                <span id="ftR" style="font-family:'DM Sans',sans-serif;font-size:9px;color:#ccc;">Valencia, Spain</span>
+            <div style="padding:12px 24px;display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-family:'DM Sans',sans-serif;font-size:10px;color:var(--c-dimmer);">© 2026 Mykhailo Yehorin</span>
+                <span style="font-family:'DM Sans',sans-serif;font-size:9px;color:var(--c-dimmer);">Valencia, Spain</span>
             </div>
 
         </div>
@@ -721,7 +524,6 @@
 </div>
 
 <script>
-    let dark = false;
     const details = {
         dripify: {
             company: 'Dripify',
@@ -730,7 +532,8 @@
             domain: 'B2B SaaS · LinkedIn automation platform',
             desc: 'Leading engineering at a sales automation SaaS platform.',
             bullets: ['Technical and team leadership across backend services', 'Architecture decisions and technical roadmap ownership', 'Code review, mentoring, and engineering standards', 'Cross-functional collaboration with product and business stakeholders', 'Previously contributed as Senior Java Engineer building core platform features'],
-            tags: ['Java 21', 'Spring Boot', 'Microservices', 'Kafka', 'PostgreSQL', 'Docker', 'AWS', 'Team Lead', 'SaaS']
+            tags: ['Java 21', 'Spring Boot', 'Microservices', 'Kafka', 'PostgreSQL', 'Docker', 'AWS', 'Team Lead', 'SaaS'],
+            tagType: 'work'
         },
         cloudworks: {
             company: 'Cloud Works',
@@ -739,7 +542,8 @@
             domain: 'Retail · International retail management system',
             desc: 'Senior backend engineer on a large-scale international retail platform.',
             bullets: ['Optimised SQL queries (5–10M rows): reduced execution from 10–20s to 20–50ms', 'Overhauled batch CSV import (~1–5GB): reduced runtime from 40min to 4min', 'Implemented Resilience4j Circuit Breaker across 18 downstream services', 'Designed AWS dev environment with Terraform', 'Set up GitHub Actions CI/CD alongside Jenkins', 'Mentored junior engineer for 6+ months'],
-            tags: ['Java', 'Spring Boot', 'Resilience4j', 'PostgreSQL', 'AWS', 'Terraform', 'Docker', 'CI/CD', 'Retail']
+            tags: ['Java', 'Spring Boot', 'Resilience4j', 'PostgreSQL', 'AWS', 'Terraform', 'Docker', 'CI/CD', 'Retail'],
+            tagType: 'work'
         },
         focusinvest: {
             company: 'Focus Invest',
@@ -748,7 +552,8 @@
             domain: 'FinTech · Investment asset aggregation',
             desc: 'Co-founded a startup to simplify investment tracking for private investors.',
             bullets: ['Built backend from scratch using hexagonal architecture', 'Integrated broker APIs: Binance, Interactive Brokers, ByBit, WhiteBit', 'Conducted 30–40 qualitative customer discovery interviews', 'Deployed MVP to AWS; graduated from Startup Depot (Lviv Business Incubator)'],
-            tags: ['Java 11', 'Spring Boot', 'MongoDB', 'PostgreSQL', 'Docker', 'AWS', 'Hexagonal Arch', 'FinTech']
+            tags: ['Java 11', 'Spring Boot', 'MongoDB', 'PostgreSQL', 'Docker', 'AWS', 'Hexagonal Arch', 'FinTech'],
+            tagType: 'work'
         },
         defensetech: {
             company: 'DefenseTech (NDA)',
@@ -757,7 +562,8 @@
             domain: 'DefenseTech · C2/C4ISR NATO-standard systems',
             desc: 'Backend for NATO-standard military C&C systems.',
             bullets: ['Built modules for battlefield decision support, artillery calculations, situational awareness', 'Digitised military logic previously handled on paper', 'Led secure integrations over bandwidth-constrained channels', 'System demonstrated to Ukrainian MOD and NATO observers; modules adopted in active use', 'Took over as Backend Team Lead after prior lead departure'],
-            tags: ['Java', 'Spring Boot', 'MQTT', 'TCP/UDP', 'Protobuf', 'PostgreSQL', 'DefenseTech', 'NATO']
+            tags: ['Java', 'Spring Boot', 'MQTT', 'TCP/UDP', 'Protobuf', 'PostgreSQL', 'DefenseTech', 'NATO'],
+            tagType: 'work'
         },
         quantedge: {
             company: 'QuantEdge Systems',
@@ -766,288 +572,58 @@
             domain: 'Algorithmic trading · Forex & Cryptocurrency',
             desc: 'Production-grade algorithmic trading platform focused on reliability, stable results, and risk management.',
             bullets: ['Designed modular system for market data ingestion, strategy execution, order management', 'Implemented strategy engines: quant models, SMC, technical analysis', 'Built real-time pipelines: signal generation, order execution, position tracking, risk management', 'Backtesting workflows for strategy validation', 'Full infrastructure development and support'],
-            tags: ['Java', 'Spring Boot', 'Quant strategies', 'SMC', 'Tech analysis', 'Backtesting', 'Forex', 'Crypto', 'Risk management']
+            tags: ['Java', 'Spring Boot', 'Quant strategies', 'SMC', 'Tech analysis', 'Backtesting', 'Forex', 'Crypto', 'Risk management'],
+            tagType: 'proj'
         }
     };
 
+    let lastFocused = null;
+
     function openModal(key) {
         const d = details[key];
-        const bg = dark ? '#0c0c0c' : '#fafaf7';
-        const border = dark ? '#1e1e1e' : '#e0ddd6';
-        const ib = dark ? '#1a1a1a' : '#e8e4dc';
-        const nameC = dark ? '#f0f0f0' : '#111';
-        const accentC = dark ? '#c8b4ff' : '#6c5ce7';
-        const subC = dark ? '#555' : '#888';
-        const labelC = dark ? '#2a2a2a' : '#bbb';
-        const bulletC = dark ? '#555' : '#777';
-        const tagBg = dark ? '#1c1530' : '#f0eeff';
-        const tagC = dark ? '#c8b4ff' : '#4a3d9e';
-        const tagB = dark ? '#3d2d6e' : '#c8b4ff';
-        const ruleC = dark ? '#f0f0f0' : '#111';
-        const box = document.getElementById('modalBox');
-        box.style.background = bg;
-        box.style.borderColor = border;
-        const hdr = document.getElementById('modalHeader');
-        hdr.style.background = bg;
-        hdr.style.borderColor = ib;
-        document.getElementById('modalTitle').style.color = nameC;
         document.getElementById('modalTitle').textContent = d.company;
-        document.getElementById('modalClose').style.borderColor = dark ? '#333' : '#ddd';
-        document.getElementById('modalClose').querySelector('i').style.color = dark ? '#666' : '#aaa';
-        const bullets = d.bullets.map(b => `<li style="color:${bulletC};">${b}</li>`).join('');
-        const tags = d.tags.map(t => `<span class="dtag" style="background:${tagBg};color:${tagC};border:0.5px solid ${tagB};">${t}</span>`).join('');
-        document.getElementById('modalBody').style.background = bg;
+        const bullets = d.bullets.map(b => `<li>${b}</li>`).join('');
+        const tags = d.tags.map(t => `<span class="tag-${d.tagType}" style="font-size:9px;padding:2px 9px;">${t}</span>`).join(' ');
         document.getElementById('modalBody').innerHTML = `
-    <div class="modal-domain" style="color:${labelC};">${d.domain}</div>
-    <div class="modal-company" style="color:${nameC};">${d.company}</div>
-    <div class="modal-role" style="color:${accentC};">${d.role}</div>
-    <div class="modal-period" style="color:${labelC};">${d.period}</div>
-    <div class="modal-rule" style="background:${ruleC};"></div>
-    <div class="modal-desc" style="color:${subC};">${d.desc}</div>
-    <ul class="modal-bullets">${bullets}</ul>
-    <div class="modal-tags">${tags}</div>`;
+            <div class="modal-domain">${d.domain}</div>
+            <div class="modal-company">${d.company}</div>
+            <div class="modal-role">${d.role}</div>
+            <div class="modal-period">${d.period}</div>
+            <div class="modal-rule"></div>
+            <div class="modal-desc">${d.desc}</div>
+            <ul class="modal-bullets">${bullets}</ul>
+            <div class="modal-tags">${tags}</div>`;
+        lastFocused = document.activeElement;
         document.getElementById('modalBackdrop').classList.add('open');
+        document.getElementById('modalClose').focus();
     }
 
     function closeModal() {
         document.getElementById('modalBackdrop').classList.remove('open');
+        if (lastFocused) lastFocused.focus();
     }
 
     function handleBackdropClick(e) {
         if (e.target === document.getElementById('modalBackdrop')) closeModal();
     }
 
-    const L = {
-        bg: '#fafaf7',
-        obg: '#f0ede8',
-        sb: '#e0ddd6',
-        ib: '#e8e4dc',
-        logo: '#111',
-        btnC: '#aaa',
-        btnB: '#ddd',
-        hn: '#111',
-        ha: '#6c5ce7',
-        hr: '#111',
-        ht: '#888',
-        pl: '#bbb',
-        pn: '#111',
-        pd: '#888',
-        pwBg: '#f0eeff',
-        pwC: '#4a3d9e',
-        pwB: '#c8b4ff',
-        pgBg: '#edfde4',
-        pgC: '#2a6e1a',
-        pgB: '#a8e090',
-        piBg: '#f0eeff',
-        piC: '#4a3d9e',
-        piB: '#c8b4ff',
-        sd: '#3a9e28',
-        st: '#bbb',
-        sl: '#ccc',
-        sc: '#6c5ce7',
-        wt: '#bbb',
-        ws: '#ccc',
-        wco: '#111',
-        wy: '#bbb',
-        wd: '#888',
-        wtBg: '#f0eeff',
-        wtC: '#4a3d9e',
-        wtB: '#c8b4ff',
-        pt: '#bbb',
-        prn: '#111',
-        prs: '#3a9e28',
-        prd: '#888',
-        prgBg: '#edfde4',
-        prgC: '#2a6e1a',
-        prgB: '#a8e090',
-        it: '#bbb',
-        iin: '#111',
-        iid: '#888',
-        icBg: '#f0eeff',
-        icC: '#4a3d9e',
-        icB: '#c8b4ff',
-        et: '#bbb',
-        eun: '#111',
-        edeC: '#6c5ce7',
-        eyr: '#bbb',
-        efull: '#111',
-        esub: '#888',
-        etagBg: '#f0eeff',
-        etagC: '#4a3d9e',
-        etagB: '#c8b4ff',
-        ctt: '#111',
-        cts: '#aaa',
-        clC: '#555',
-        clB: '#eee',
-        ftC: '#ccc',
-        ch: '#bbb'
-    };
-    const D = {
-        bg: '#0c0c0c',
-        obg: '#080808',
-        sb: '#1e1e1e',
-        ib: '#1a1a1a',
-        logo: '#f0f0f0',
-        btnC: '#444',
-        btnB: '#222',
-        hn: '#f0f0f0',
-        ha: '#c8b4ff',
-        hr: '#f0f0f0',
-        ht: '#555',
-        pl: '#2a2a2a',
-        pn: '#f0f0f0',
-        pd: '#555',
-        pwBg: '#1c1530',
-        pwC: '#c8b4ff',
-        pwB: '#3d2d6e',
-        pgBg: '#0d2010',
-        pgC: '#d5ffbe',
-        pgB: '#1e4d20',
-        piBg: '#1c1530',
-        piC: '#c8b4ff',
-        piB: '#3d2d6e',
-        sd: '#d5ffbe',
-        st: '#333',
-        sl: '#2a2a2a',
-        sc: '#c8b4ff',
-        wt: '#2a2a2a',
-        ws: '#333',
-        wco: '#f0f0f0',
-        wy: '#333',
-        wd: '#555',
-        wtBg: '#1c1530',
-        wtC: '#c8b4ff',
-        wtB: '#3d2d6e',
-        pt: '#2a2a2a',
-        prn: '#f0f0f0',
-        prs: '#d5ffbe',
-        prd: '#555',
-        prgBg: '#0d2010',
-        prgC: '#d5ffbe',
-        prgB: '#1e4d20',
-        it: '#2a2a2a',
-        iin: '#f0f0f0',
-        iid: '#555',
-        icBg: '#1c1530',
-        icC: '#c8b4ff',
-        icB: '#3d2d6e',
-        et: '#2a2a2a',
-        eun: '#f0f0f0',
-        edeC: '#c8b4ff',
-        eyr: '#333',
-        efull: '#f0f0f0',
-        esub: '#555',
-        etagBg: '#1c1530',
-        etagC: '#c8b4ff',
-        etagB: '#3d2d6e',
-        ctt: '#f0f0f0',
-        cts: '#444',
-        clC: '#444',
-        clB: '#1e1e1e',
-        ftC: '#333',
-        ch: '#444'
-    };
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeModal();
+    });
 
-    function sc(ids, c) {
-        ids.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.style.color = c;
-        });
-    }
-
-    function sbg(ids, c) {
-        ids.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.style.background = c;
-        });
-    }
-
-    function stag(ids, bg, c, b) {
-        ids.forEach(id => {
-            const el = document.getElementById(id);
-            if (el) {
-                el.style.background = bg;
-                el.style.color = c;
-                el.style.borderColor = b;
-            }
-        });
-    }
-
-    function apply(t) {
-        document.getElementById('outerWrap').style.background = t.obg;
-        sbg(['site', 'contactSection', 'contactLeft', 'contactRight'], t.bg);
-        document.getElementById('site').style.borderColor = t.sb;
-        ['nav', 'heroTop', 'pillars', 'p1', 'p2', 'workSection', 'workHead', 'wr1', 'wr2', 'wr3', 'wr4', 'wl1', 'wl2', 'wl3', 'wl4', 'statusBar', 'projSection', 'projHead', 'pr1', 'prl1', 'intSection', 'intHead', 'ii1', 'ii2', 'ii3', 'eduSection', 'eduHead', 'el1', 'el2', 'el3', 'contactSection', 'contactLeft', 'footer'].forEach(id => {
-            const el = document.getElementById(id);
-            if (el) el.style.borderColor = t.ib;
-        });
-        document.getElementById('logo').style.color = t.logo;
-        document.getElementById('themeBtn').style.borderColor = t.btnB;
-        document.getElementById('ico').style.color = t.btnC;
-        document.getElementById('tt').style.color = t.btnC;
-        document.getElementById('heroName').style.color = t.hn;
-        document.getElementById('heroAccent').style.color = t.ha;
-        document.getElementById('heroRule').style.background = t.hr;
-        document.getElementById('heroTagline').style.color = t.ht;
-        sc(['pl1', 'pl2', 'pl3'], t.pl);
-        sc(['pn1', 'pn2', 'pn3'], t.pn);
-        sc(['pd1', 'pd2', 'pd3'], t.pd);
-        stag(['pw1', 'pw2', 'pw3', 'pw4'], t.pwBg, t.pwC, t.pwB);
-        stag(['pg1', 'pg2', 'pg3'], t.pgBg, t.pgC, t.pgB);
-        stag(['pi1', 'pi2', 'pi3', 'pi4'], t.piBg, t.piC, t.piB);
-        document.getElementById('sDot').style.background = t.sd;
-        sc(['sText'], t.st);
-        sc(['sLoc'], t.sl);
-        document.getElementById('sCta').style.color = t.sc;
-        document.getElementById('sCta').style.borderColor = t.sc;
-        sc(['workTitle'], t.wt);
-        sc(['workSub'], t.ws);
-        sc(['wco1', 'wco2', 'wco3', 'wco4'], t.wco);
-        sc(['wy1', 'wy2', 'wy3', 'wy4'], t.wy);
-        sc(['wd1', 'wd2', 'wd3', 'wd4'], t.wd);
-        stag(['wt1a', 'wt1b', 'wt1c', 'wt1d', 'wt2a', 'wt2b', 'wt2c', 'wt2d', 'wt3a', 'wt3b', 'wt3c', 'wt4a', 'wt4b', 'wt4c'], t.wtBg, t.wtC, t.wtB);
-        sc(['projTitle'], t.pt);
-        sc(['prn1'], t.prn);
-        document.getElementById('prs1').style.color = t.prs;
-        sc(['prd1'], t.prd);
-        stag(['prg1', 'prg2', 'prg3', 'prg4'], t.prgBg, t.prgC, t.prgB);
-        sc(['intTitle'], t.it);
-        sc(['iin1', 'iin2', 'iin3', 'iin4'], t.iin);
-        sc(['iid1', 'iid2', 'iid3', 'iid4'], t.iid);
-        stag(['ic1', 'ic2', 'ic3', 'ic4'], t.icBg, t.icC, t.icB);
-        sc(['eduTitle'], t.et);
-        sc(['eun1', 'eun2', 'eun3'], t.eun);
-        sc(['ede1', 'ede2', 'ede3'], t.edeC);
-        sc(['eyr1', 'eyr2', 'eyr3'], t.eyr);
-        sc(['efull1', 'efull2', 'efull3'], t.efull);
-        sc(['esub1', 'esub2', 'esub3'], t.esub);
-        stag(['etag1a', 'etag1b', 'etag1c', 'etag2a', 'etag2b', 'etag2c', 'etag2d', 'etag3a', 'etag3b', 'etag3c'], t.etagBg, t.etagC, t.etagB);
-        sc(['ctTitle'], t.ctt);
-        sc(['ctSub'], t.cts);
-        ['cl1', 'cl2', 'cl3', 'cl4'].forEach(id => {
-            const el = document.getElementById(id);
-            if (el) {
-                el.style.color = t.clC;
-                el.style.borderColor = t.clB;
-            }
-        });
-        sc(['ftL', 'ftR'], t.ftC);
-        ['ch1', 'ch2', 'ch3', 'ch4', 'pch1'].forEach(id => {
-            const el = document.getElementById(id);
-            if (el) {
-                el.querySelectorAll('span').forEach(sp => sp.style.color = t.ch);
-            }
-        });
-        // Update sec-labels color
-        document.querySelectorAll('.sec-label').forEach(el => el.style.color = t.pl);
+    let dark = document.documentElement.classList.contains('dark');
+    if (dark) {
+        document.getElementById('ico').className = 'ti ti-sun';
+        document.getElementById('tt').textContent = 'Light';
     }
 
     function toggleTheme() {
         dark = !dark;
-        apply(dark ? D : L);
+        document.documentElement.classList.toggle('dark', dark);
         document.getElementById('ico').className = dark ? 'ti ti-sun' : 'ti ti-moon';
         document.getElementById('tt').textContent = dark ? 'Light' : 'Dark';
+        localStorage.setItem('theme', dark ? 'dark' : 'light');
     }
-
-    apply(L);
 </script>
+</body>
+</html>
